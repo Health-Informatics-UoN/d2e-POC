@@ -1,0 +1,16 @@
+{
+  "options": {
+    "flowActionType": "create_datamart_cache",
+    "databaseCode": "__DATABASE_CODE__",
+    "cacheId": "__CACHE_ID__",
+    "schemaName": "demo_cdm_results",
+    "tablesToCreateDuckdbFtsIndex": [],
+    "snapshotCopyConfig": {
+      "tableConfig": [
+        { "tableName": "cohort", "columnsToBeCopied": [] },
+        { "tableName": "cohort_definition", "columnsToBeCopied": [] }
+      ]
+    },
+    "dryRun": false
+  }
+}

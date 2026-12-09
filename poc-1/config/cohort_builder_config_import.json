@@ -1,0 +1,3853 @@
+{
+  "chartOptions": {
+    "boxplot": {
+      "beginVisible": true,
+      "collectionEnabled": true,
+      "downloadEnabled": true,
+      "fillMissingValuesEnabled": true,
+      "imageDownloadEnabled": true,
+      "pdfDownloadEnabled": true,
+      "visible": true
+    },
+    "custom": {
+      "customCharts": [],
+      "visible": true
+    },
+    "initialAttributes": {
+      "categories": [
+        "patient.attributes.Gender_concept_name",
+        "patient.attributes.Age"
+      ],
+      "measures": [
+        "patient.attributes.pcount"
+      ],
+      "stackCategory": []
+    },
+    "initialChart": "stacked",
+    "km": {
+      "beginVisible": true,
+      "collectionEnabled": true,
+      "confidenceInterval": 1.95996398454,
+      "downloadEnabled": true,
+      "filters": [],
+      "imageDownloadEnabled": true,
+      "pdfDownloadEnabled": true,
+      "selectedEndInteractions": [],
+      "selectedInteractions": [],
+      "visible": true
+    },
+    "list": {
+      "beginVisible": true,
+      "collectionEnabled": true,
+      "downloadEnabled": true,
+      "maxPatientsExport": 2000000,
+      "pageSize": 20,
+      "visible": true,
+      "zipDownloadEnabled": true
+    },
+    "minCohortSize": 1,
+    "sac": {
+      "enabled": false,
+      "sacCharts": [],
+      "visible": false
+    },
+    "shared": {
+      "enabled": false,
+      "systemName": "MRI"
+    },
+    "stacked": {
+      "beginVisible": true,
+      "collectionEnabled": true,
+      "downloadEnabled": true,
+      "fillMissingValuesEnabled": true,
+      "imageDownloadEnabled": true,
+      "kernelDensityPlotEnabled": false,
+      "overlappingBarChartEnabled": false,
+      "overlappingHistogramEnabled": false,
+      "pdfDownloadEnabled": true,
+      "visible": true
+    },
+    "vb": {
+      "enabled": false,
+      "referenceName": "GRCh37",
+      "visible": true
+    }
+  },
+  "configInformations": {
+    "note": ""
+  },
+  "filtercards": [
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": false,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": false
+          },
+          "measure": true,
+          "modelName": "Patient Count",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": false
+          },
+          "source": "patient.attributes.pcount",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Month of Birth",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.monthOfBirth",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Year of Birth",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.yearOfBirth",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Birth Datetime",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.dateOfBirth",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Ethnicity concept id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.ethnicityconceptid",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Location id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.locationid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 8,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Gender source value",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.gendersourcevalue",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 9,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Race source value",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.racesourcevalue",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 10,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Ethnicity source value",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.ethnicitysourcevalue",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 11,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Gender concept id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.genderconceptid",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "defaultBinSize": 10,
+          "filtercard": {
+            "initial": true,
+            "order": 12,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Age",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.Age",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 13,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Race",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.raceName",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 14,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Ethnicity",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.ethnicityName",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 15,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Race concept id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.raceconceptid",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": true,
+            "order": 16,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Gender",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.attributes.Gender_concept_name",
+          "useRefText": true,
+          "useRefValue": true
+        }
+      ],
+      "initial": true,
+      "initialPatientlistColumn": true,
+      "modelName": "MRI_PA_SERVICES_FILTERCARD_TITLE_BASIC_DATA",
+      "order": 1,
+      "source": "patient",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Visit concept name",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.visit.attributes.visit_occ_concept_name",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Visit End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.visit.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Visit Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.visit.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.visit.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Visit occurrence Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.visit.attributes.visitid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Visit type concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.visit.attributes.visittypeconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": true,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Visit concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.visit.attributes.visitconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Visit",
+      "order": 2,
+      "source": "patient.interactions.visit",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Specimen concept name",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.specimen.attributes.specimen_concept_name",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.specimen.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Specimen Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.specimen.attributes.specimenid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Quantity",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.specimen.attributes.quantity",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Specimen Datetime",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.specimen.attributes.specimendatetime",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Specimen Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.specimen.attributes.specimendate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": true,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Specimen concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": true,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.specimen.attributes.specimenconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 8,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Specimen type concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.specimen.attributes.specimentypeconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 9,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Anatomic site concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.specimen.attributes.anatomicsiteconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 10,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Disease status concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.specimen.attributes.diseasestatusconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 11,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Unit concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.specimen.attributes.unitconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Specimen",
+      "order": 3,
+      "source": "patient.interactions.specimen",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Procedure Datetime",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.proc.attributes.procdatetime",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Procedure Occurrence Concept Set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.proc.attributes.procconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Quantity",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.proc.attributes.qty",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.proc.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Procedure type concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.proc.attributes.proctypeconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Modifier concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.proc.attributes.modifierconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Procedure concept name",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.proc.attributes.procconceptname",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 8,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Procedure concept id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.proc.attributes.procconceptid",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 9,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Procedure Event ID",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.proc.attributes.proceventid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 10,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Procedure Occurrence End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.proc.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 11,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Procedure Occurrence Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.proc.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Procedure Occurrence",
+      "order": 4,
+      "source": "patient.interactions.proc",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Payer Plan Period End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.ppperiod.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Payer Plan Period Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.ppperiod.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.ppperiod.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Payer Plan Period Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.ppperiod.attributes.ppperiodid",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Payer Plan Period",
+      "order": 5,
+      "source": "patient.interactions.ppperiod",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Episode ID",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.episode.attributes.episode_id",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Episode",
+      "order": 6,
+      "source": "patient.interactions.episode",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Observation Period End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.obsperiod.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Observation Period Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.obsperiod.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.obsperiod.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Observation period Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.obsperiod.attributes.obsperiodid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Period type concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.obsperiod.attributes.periodtypeconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Observation Period",
+      "order": 7,
+      "source": "patient.interactions.obsperiod",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Observation concept name",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.obs_concept_name",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Observation Datetime",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.obsdatetime",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Observation Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.obsdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Observation Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Observation End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Observation Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.observationid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 8,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Value as string",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.verbatimtext",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 9,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Value as number",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.numval",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": true,
+            "order": 10,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Observation concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.obsconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 11,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Observation type concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.observationtypeconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 12,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Value as concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.valueasconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 13,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Qualifier concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.qualifierconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 14,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Unit concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.observation.attributes.unitconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Observation",
+      "order": 8,
+      "source": "patient.interactions.observation",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Value As Number",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.measurement.attributes.numval",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.measurement.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Measurement Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.measurement.attributes.measurementid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Measurement type concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.measurement.attributes.measurementtypeconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Value as concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.measurement.attributes.valueasconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Unit concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.measurement.attributes.unitconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Measurement concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.measurement.attributes.measurementconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 8,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Measurement concept name",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.measurement.attributes.meas_concept_name",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 9,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Measurement End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.measurement.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 10,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Measurement Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.measurement.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Measurement",
+      "order": 9,
+      "source": "patient.interactions.measurement",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug concept name",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.drug_concept_name",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug Exposure End Datetime",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.enddatetime",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Refills",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.refills",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug Exposure Start Datetime",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.startdatetime",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Stop Reason",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.stopreason",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug Exposure End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug Exposure Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 8,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Lot Number",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.lotnumber",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 9,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug Exposure Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.drugexposureid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 10,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Sig",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.sig",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 11,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 12,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Verbatim End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.verbatimenddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 13,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Days of supply",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.dayssupply",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": true,
+            "order": 14,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.drugconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 15,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Route concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.routeconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 16,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug type concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugexposure.attributes.drugtypeconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Drug Exposure",
+      "order": 10,
+      "source": "patient.interactions.drugexposure",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug Era End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugera.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug Era Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugera.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugera.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug Era Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugera.attributes.drugeraid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Gap Days",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugera.attributes.gapdays",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Drug Exposure Count",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugera.attributes.drugexpcount",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": true,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.drugera.attributes.drugconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Drug Era",
+      "order": 11,
+      "source": "patient.interactions.drugera",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.doseera.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Dose Era End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.doseera.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Dose Era Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.doseera.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Dose Value",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.doseera.attributes.dosevalue",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Dose Era Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.doseera.attributes.doseeraid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Drug concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.doseera.attributes.drugconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Unit concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.doseera.attributes.unitconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Dose Era",
+      "order": 12,
+      "source": "patient.interactions.doseera",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Device concept name",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.deviceexposure.attributes.device_concept_name",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Device Exposure End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.deviceexposure.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Device Exposure Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.deviceexposure.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.deviceexposure.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Device Exposure Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.deviceexposure.attributes.deviceexposureid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Device Type concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.deviceexposure.attributes.devicetypeconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": true,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Device concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.deviceexposure.attributes.deviceconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Device Exposure",
+      "order": 13,
+      "source": "patient.interactions.deviceexposure",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Death Type concept name",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.death.attributes.death_type_concept_name",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Death Type concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.death.attributes.deathtypeconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.death.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Death Datetime",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.death.attributes.deathdatetime",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Death Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.death.attributes.deathdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Death Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.death.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Death End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.death.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Death",
+      "order": 14,
+      "source": "patient.interactions.death",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Visit Occurrence Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionoccurrence.attributes.visitoccurrenceid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionoccurrence.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionoccurrence.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionoccurrence.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition Occurrence Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionoccurrence.attributes.conditionoccurrenceid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition Type concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionoccurrence.attributes.conditiontypeconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition Source concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionoccurrence.attributes.conditionsourceconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 8,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition Status concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionoccurrence.attributes.conditionstatusconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": true,
+            "order": 9,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionoccurrence.attributes.conditionconceptset",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 10,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition concept Name",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionoccurrence.attributes.condition_occ_concept_name",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 11,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition Source concept code",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionoccurrence.attributes.condition_source_concept_code",
+          "useRefText": true,
+          "useRefValue": true
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Condition Occurrence",
+      "order": 15,
+      "source": "patient.interactions.conditionoccurrence",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition Era Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionera.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition Era End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionera.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Condition Occurrence Count",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionera.attributes.count",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionera.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition Era Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionera.attributes.conditioneraid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": true,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Condition concept set",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.conditionera.attributes.Condition_era_concept_set",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Condition Era",
+      "order": 16,
+      "source": "patient.interactions.conditionera",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "Cohort Definition Id",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.cohort.attributes.cohortdefinitionid",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Subject Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.cohort.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.cohort.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.cohort.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Cohort",
+      "order": 17,
+      "source": "patient.interactions.cohort",
+      "visible": true
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Link ID",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.linkID",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Value coding value",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.valueCodingValue",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Record ID",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.recordID",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Questionnaire language",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.questionnaireLanguage",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Questionnaire status",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.questionnaireStatus",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Questionnaire authored",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.questionnaireAuthored",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Text",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.text",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 8,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Value type",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.valueType",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 9,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Value",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.value",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 10,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Questionnaire reference",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.questionnaireReference",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 11,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Questionnaire version",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.questionnaireVersion",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 12,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Questionaire extension effective date url",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.extensionEffectiveDateUrl",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 13,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Questionaire extension valuedate",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.questionnaire.attributes.extensionValuedate",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Questionnaire",
+      "order": 18,
+      "source": "patient.interactions.questionnaire",
+      "visible": false
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Link ID",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.item.attributes.linkID",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Item ID",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.item.attributes.recordID",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Text",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.item.attributes.text",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Item",
+      "order": 19,
+      "source": "patient.interactions.item",
+      "visible": false
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Link ID",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.answer.attributes.linkID",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Value coding value",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.answer.attributes.valueCodingValue",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Value type",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.answer.attributes.valueType",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Value",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.answer.attributes.value",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Answer",
+      "order": 20,
+      "source": "patient.interactions.answer",
+      "visible": false
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Consent Datetime",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.Consent_74db26d2_bb75_489a_a841_051c85dc897b.attributes.consentdatetime",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Person id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.Consent_74db26d2_bb75_489a_a841_051c85dc897b.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Parent Consent Detail Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.Consent_74db26d2_bb75_489a_a841_051c85dc897b.attributes.parentconsentdetailid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Status",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.Consent_74db26d2_bb75_489a_a841_051c85dc897b.attributes.status",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 5,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Value",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.Consent_74db26d2_bb75_489a_a841_051c85dc897b.attributes.textval",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 6,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Category",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.Consent_74db26d2_bb75_489a_a841_051c85dc897b.attributes.consentcategory",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 7,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Attribute",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.Consent_74db26d2_bb75_489a_a841_051c85dc897b.attributes.New_Attribute_1_3d0da2a3_f0de_4112_b87c_e7aff266c0d8",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 8,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Attribute Group Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.Consent_74db26d2_bb75_489a_a841_051c85dc897b.attributes.Attribute_copy_53f290b7_70e9_4c1e_bd6d_605bc916ce66",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 9,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Consent Detail Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.Consent_74db26d2_bb75_489a_a841_051c85dc897b.attributes.Consent_Id_copy_60a4adeb_1e84_4f04_b7d5_8eb1c006f56d",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "Consent",
+      "order": 21,
+      "source": "patient.interactions.Consent_74db26d2_bb75_489a_a841_051c85dc897b",
+      "visible": false
+    },
+    {
+      "attributes": [
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 1,
+            "visible": true
+          },
+          "measure": true,
+          "modelName": "External Cohort Definition",
+          "ordered": true,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.cdmcohort.attributes.cohortdefinitionid",
+          "useRefText": true,
+          "useRefValue": true
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 2,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Subject Id",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.cdmcohort.attributes.pid",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 3,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "End Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.cdmcohort.attributes.enddate",
+          "useRefText": false,
+          "useRefValue": false
+        },
+        {
+          "cached": true,
+          "category": true,
+          "filtercard": {
+            "initial": false,
+            "order": 4,
+            "visible": true
+          },
+          "measure": false,
+          "modelName": "Start Date",
+          "ordered": false,
+          "patientlist": {
+            "initial": false,
+            "linkColumn": false,
+            "visible": true
+          },
+          "source": "patient.interactions.cdmcohort.attributes.startdate",
+          "useRefText": false,
+          "useRefValue": false
+        }
+      ],
+      "initial": false,
+      "initialPatientlistColumn": false,
+      "modelName": "External Cohort",
+      "order": 22,
+      "source": "patient.interactions.cdmcohort",
+      "visible": true
+    }
+  ],
+  "panelOptions": {
+    "addToCohorts": true,
+    "atlasCohortDefinition": false,
+    "calcViewAccessPoint": true,
+    "cohortEntryExit": false,
+    "domainValuesLimit": 5000,
+    "externalAccessPoints": true,
+    "inclusionReport": true,
+    "intersectViewInclusionReport": false,
+    "usePaAtlas": false
+  }
+}
