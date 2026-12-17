@@ -1,0 +1,31 @@
+[project]
+name = "bunny2circe"
+version = "0.1.0"
+description = "Convert Hutch Bunny availability queries to OHDSI Circe cohort definitions"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.13"
+dependencies = ["hutch-bunny"]
+
+[tool.uv.sources]
+hutch-bunny = { git = "https://github.com/Health-Informatics-UoN/hutch-bunny", tag = "1.9.7" }
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bunny2circe"]
+
+[tool.ruff]
+line-length = 120
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+strict = true
+plugins = ["pydantic.mypy"]
+files = ["src", "tests"]
